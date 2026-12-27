@@ -1,0 +1,1 @@
+{"version": 1, "scenarios": [{"id": "BEH-PERSIST-1", "enabled": true, "version": 1, "severity": "high", "description": "Автозагрузка → сетевое соединение → запуск интерпретатора", "steps": [{"action": "file_write", "target_glob": "*startup*"}, {"action": "net_connect", "max_interval": 60}, {"action": "exec_child", "target_glob": "powershell*", "max_interval": 60}]}]}
